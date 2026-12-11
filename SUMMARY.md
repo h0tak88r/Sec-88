@@ -190,6 +190,7 @@
   * [Frida Cheat Sheet](android-appsec/frida-cheat-sheet.md)
   * [Magisk & LSPosed Modules](android-appsec/magisk-and-lsposed-modules.md)
 * [IOS-AppSec](ios-appsec/README.md)
+  * [iOS Penetration Testing — Complete Guide](ios-appsec/ios-pentesting-complete-guide.md)
   * [iOS Device/Simulator Setup](ios-appsec/ios-device-simulator-setup.md)
   * [Understanding iOS Security Basics](ios-appsec/understanding-ios-security-basics.md)
   * [iOS Pentesting Environment Setup](ios-appsec/ios-pentesting-environment-setup.md)
