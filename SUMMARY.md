@@ -7,6 +7,7 @@
   * [Web Services Based Checklist](checklists/web-services-based-checklist.md)
   * [Features Abuse CheckList](checklists/features-abuse-checklist.md)
   * [Android App Pentesting Checklist](checklists/android-app-pentesting-checklist.md)
+  * [iOS App Pentesting Checklist](checklists/ios-app-pentesting-checklist.md)
   * [Hunting Checklist](checklists/hunting-methodology.md)
   * [Web Bug Based Checklist](checklists/web-bug-based-checklist.md)
   * [Thick Client Pentesting Checklist](checklists/thick-client-pentesting-checklist.md)
